@@ -2,7 +2,7 @@
 
 캠퍼스에서 우산을 빌리고 반납하는 무인 대여 서비스입니다. Android 앱에서 QR을 발급받아 보관함을 열고, IR 센서가 우산의 이동을 감지하면 서버가 대여나 반납을 확정합니다.
 
-**3인 팀 캡스톤디자인 (2026.03~06)**에서 Android 앱, FastAPI 서버, 보관함과 서버 사이의 API를 맡았습니다. 보관함 제작과 Raspberry Pi 제어 프로그램은 팀원이 담당했으며, 장치 제어 코드는 이 저장소에 없습니다. 프로젝트 종료 후에는 QR과 센서 요청이 겹쳐도 대여 상태나 포인트 기록이 중복 처리되지 않도록 서버를 개선했습니다(2026.08~10).
+**3인 팀 캡스톤디자인** (2026년 3–6월)에서 Android 앱, FastAPI 서버, 보관함과 서버 사이의 API를 맡았습니다. 보관함 제작과 Raspberry Pi 제어 프로그램은 팀원이 담당했으며, 장치 제어 코드는 이 저장소에 없습니다. 프로젝트 종료 후에는 QR과 센서 요청이 겹쳐도 대여 상태나 포인트 기록이 중복 처리되지 않도록 서버를 개선했습니다(2026년 8–10월).
 
 [![서버 테스트](https://github.com/gduck0/umbrellaisnow/actions/workflows/server-tests.yml/badge.svg)](https://github.com/gduck0/umbrellaisnow/actions/workflows/server-tests.yml)
 [![Android 빌드](https://github.com/gduck0/umbrellaisnow/actions/workflows/android-build.yml/badge.svg)](https://github.com/gduck0/umbrellaisnow/actions/workflows/android-build.yml)
