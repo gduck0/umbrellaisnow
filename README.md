@@ -12,8 +12,6 @@ Android 앱에서 QR로 보관함을 열고, 센서가 우산의 이동을 감�
 
 앱 화면 크게 보기: [대여 시작](docs/images/app-home.webp) / [슬롯 선택](docs/images/slot-selection.jpg)
 
-<a id="qr-sensor-tests"></a>
-
 ## 1. 같은 QR로 동시에 요청해도 대여 허가는 한 건
 
 - **설계:** SQLite에서 `BEGIN IMMEDIATE`로 조회 전에 쓰기 트랜잭션을 시작하고, 아직 사용되거나 폐기되지 않은 토큰만 사용 처리했습니다. 대여 QR을 새로 발급할 때는 같은 사용자 **또는** 같은 슬롯의 이전 미사용 QR을 폐기합니다.
